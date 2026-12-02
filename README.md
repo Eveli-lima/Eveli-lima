@@ -23,8 +23,6 @@ Atuo na ponte entre negócio e tecnologia: levantamento de requisitos, modelagem
 | **MeusMoldesOnline** | Geração paramétrica de moldes de costura digitais sob medida para o biotipo brasileiro. | Concepção do produto, regras de negócio e arquitetura inicial. | Next.js, TypeScript, Vitest | Em desenvolvimento |
 | **Guias para Consultas** | Documentação prática com comandos e referências rápidas de ambiente e fluxo de trabalho. | Curadoria e escrita técnica em Markdown. | Git, GitHub, Python venv, Docker, CI/CD | [Repositório](https://github.com/Eveli-lima/Guias-para-consultas) |
 
-> Projetos institucionais e sob demanda desenvolvidos via **DEVMAR** (como sistemas de conciliação bancária e ordens de serviço) são mantidos em repositórios privados por questões contratuais.
-
 ---
 
 ### Ferramentas e Ecossistema
